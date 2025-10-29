@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <PublishTrimmed>True</PublishTrimmed>
+        <TrimMode>partial</TrimMode>
+        <TrimmerSingleWarn>false</TrimmerSingleWarn>
+        <PublishAot>True</PublishAot>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="CSharpInteractive" Version="[1.1.9, 1.2.0)" />
+        <PackageReference Include="VYaml" Version="1.*" />
+        <PackageReference Include="ZCS.Utf8Json" Version="1.4.5" />
+    </ItemGroup>
+
+</Project>

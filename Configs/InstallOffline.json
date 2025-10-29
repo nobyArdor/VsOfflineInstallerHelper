@@ -1,0 +1,13 @@
+{
+  "Include": [ "./Base.json" ],
+  "Executing": "./vs_community.exe",
+  "ExecuteParams": [
+    "--noWeb",
+    "--addProductLang",
+    "en-US",
+    "--addProductLang",
+    "ru-RU",
+    "--config",
+    "./.vsconfig"
+  ]
+}

@@ -1,0 +1,4 @@
+  Executing: "./vs_community.exe"
+  Configure:
+      ResolveFullPath: true
+      CheckFileExists: true

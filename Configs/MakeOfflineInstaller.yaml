@@ -1,0 +1,11 @@
+  Include: 
+    - "./Base.yaml"
+  ExecuteParams:
+    - "--layout"
+    - "./Layout"
+    - "--lang"
+    - "en-US"
+    - "ru-RU"
+    - "--config"
+    - "./.vsconfig"
+    - "--useLatestInstaller"

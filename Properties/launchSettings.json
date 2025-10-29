@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "VsCodeInstallerHelper": {
+      "commandName": "Project",
+      "commandLineArgs": "B:\\Seafile\\AKARA_development_utilities\\VS\\Current\\2022\\InstallOffline.json",
+      "nativeDebugging": true
+    }
+  }
+}

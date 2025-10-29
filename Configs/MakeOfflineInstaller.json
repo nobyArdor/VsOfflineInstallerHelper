@@ -1,0 +1,14 @@
+{
+  "Include": [ "./Base.json" ],
+  "ExecuteParams": [
+    "--layout",
+    "./Layout",
+    "--lang",
+    "en-US",
+    "ru-RU",
+    "--config",
+    "./.vsconfig",
+    "--useLatestInstaller"
+  ]
+    
+}

@@ -1,0 +1,11 @@
+  Include: 
+    - "./Base.yaml"
+  Executing: "./Layout/vs_community.exe"
+  ExecuteParams: 
+    - "--noWeb"
+    - "--addProductLang"
+    - "en-US"
+    - "--addProductLang"
+    - "ru-RU"
+    - "--config"
+    - "./.vsconfig"
